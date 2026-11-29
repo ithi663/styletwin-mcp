@@ -1,5 +1,7 @@
 # StyleTwin MCP Server (`app.styletwin/styletwin`)
 
+[![StyleTwin MCP connector](https://glama.ai/mcp/connectors/app.styletwin/styletwin/badges/score.svg)](https://glama.ai/mcp/connectors/app.styletwin/styletwin)
+
 Official hosted remote **Model Context Protocol (MCP)** server for **[StyleTwin: Outfit Planner](https://styletwin.app/)** (formerly Wearbird) — an AI stylist, digital wardrobe, and outfit planner for iPhone, iPad, and Android.
 
 Connect your real closet to **Claude**, **ChatGPT**, **Cursor**, or any Streamable HTTP MCP client to build weather-aware outfits strictly from clothes you already own.
