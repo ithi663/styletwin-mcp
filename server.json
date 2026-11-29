@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.styletwin/styletwin",
+  "title": "StyleTwin",
+  "description": "Outfits from clothes you own: your StyleTwin closet (wardrobe), saved outfits, calendar and weather.",
+  "version": "1.0.0",
+  "websiteUrl": "https://styletwin.app/ai-chats",
+  "icons": [
+    {
+      "src": "https://styletwin.app/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["288x288"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.styletwin.app/mcp"
+    }
+  ]
+}
